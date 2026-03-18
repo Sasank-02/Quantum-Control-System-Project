@@ -1,1 +1,3 @@
+pip install qiskit qiskit-aer matplotlib numpy
+pip install qiskit-dynamics
 python quantum_control_project.py
